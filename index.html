@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <title>My Website</title>
+  <title>Vaibhav Kamal — Software Engineer</title>
 </head>
 
 <body>
@@ -24,7 +24,7 @@
           </div>
           <ul>
             <li><a href="#hero" data-after="Home">Home</a></li>
-            <li><a href="#skills" data-after="Skill">Skills</a></li>
+            <li><a href="#skills" data-after="Skills">Skills</a></li>
             <li><a href="#projects" data-after="Projects">Projects</a></li>
             <li><a href="#about" data-after="About">About</a></li>
             <li><a href="#contact" data-after="Contact">Contact</a></li>
@@ -35,50 +35,91 @@
   </section>
   <!-- End Header -->
 
-  <!-- Hero Section  -->
+  <!-- Hero Section -->
   <section id="hero">
     <div class="hero container">
       <div>
         <h1>Hello, <span></span></h1>
         <h1>My Name is <span></span></h1>
         <h1>Vaibhav <span></span></h1>
-        <a href="#projects" type="button" class="cta1">Portfolio</a>
+        <p class="hero-role">Software Engineer · Backend & Cloud · AI Systems</p>
+        <div class="hero-chips">
+          <span class="chip">AWS Lambda</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Hugging Face</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Python</span>
+          <!-- <span class="chip">Next.js</span> -->
+        </div>
+        <div class="hero-chips">
+        <a href="https://drive.google.com/file/d/1Wlq_GLWG6cYVcNuFsr_P0BgFvyC1Rhpl/view?usp=drive_link" target="_blank" class="cta1">Download CV</a>
+        <a href="#projects" type="button" class="cta1">View Projects</a>
+        <a href="#contact" type="button" class="cta1">Contact Me</a>
+        </div>
+        <!-- <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">App Users</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Lambda Functions</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num">10mo</span>
+            <span class="stat-label">Experience</span>
+          </div>
+        </div> -->
+        <!-- <a href="#projects" type="button" class="cta1">View Projects</a>
+        <a href="#contact" type="button" class="cta1">Contact Me</a> -->
       </div>
     </div>
   </section>
-  <!-- End Hero Section  -->
+  <!-- End Hero Section -->
 
   <!-- Skill Section -->
   <section id="skills">
     <div class="skills container">
       <div class="skill-top">
         <h1 class="section-title">Sk<span>i</span>lls</h1>
-        <p>These are some of my skill which i have learned by implementing them well and there are many more to learn !</p>
+        <p>A full-stack and cloud engineer with hands-on experience across backend systems, AI/ML pipelines, serverless infrastructure, and frontend development.</p>
       </div>
       <div class="skill-bottom">
         <div class="skill-item">
+          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/cloud.png" /></div>
+          <h2>Cloud & DevOps</h2>
+          <h4>Professional Level</h4>
+          <p>Architected and deployed serverless infrastructure on AWS using Lambda, ECR, API Gateway, EventBridge, CloudWatch, S3, IAM, and CloudFront. Containerised services with Docker and implemented CI/CD pipelines for production deployments.</p>
+        </div>
+        <div class="skill-item">
           <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>Web Development</h2>
+          <h2>Backend Development</h2>
+          <h4>Professional Level</h4>
+          <p>Building production-grade REST APIs with Node.js and Express.js, JWT-based authentication, real-time systems with Supabase Realtime, and PostgreSQL database management. Experienced in system design and cross-functional feature delivery.</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
+          <h2>AI & ML Integration</h2>
           <h4>Intermediate Level</h4>
-          <p>I'm a web developer passionate about creating engaging and user-friendly web experiences. With expertise 
-        in front-end and back-end development, I build responsive, optimized websites using modern frameworks and 
-        technologies such as HTML, CSS, JavaScript, Node.js, and more.</p>
+          <p>Integrated Hugging Face Transformers (XLM-RoBERTa, CLIP, Whisper) and computer vision models (Facenet512, NSFW detection) for real-time content moderation. Deployed as Python Lambda functions with S3-based model management and lazy loading.</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/code.png" /></div>
+          <h2>Web & Frontend</h2>
+          <h4>Intermediate Level</h4>
+          <p>Building responsive web applications and admin dashboards using Next.js, TypeScript, HTML, CSS, and Bootstrap. Developed a secure admin portal with OTP-based 2FA, hosted statically on AWS S3.</p>
+        </div>
+        <div class="skill-item">
+          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/database.png" /></div>
+          <h2>Data & Python</h2>
+          <h4>Intermediate Level</h4>
+          <p>Exploratory data analysis and visualisation using Python libraries — NumPy, Pandas, Seaborn, and Matplotlib. Applied data handling optimisations improving processing speed by 30%.</p>
         </div>
         <div class="skill-item">
           <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
           <h2>C / C++</h2>
           <h4>Intermediate Level</h4>
-          <p>C and C++ are foundational languages that power high-performance applications and systems programming. 
-        With C, I have a strong understanding of low-level memory management. Meanwhile,  C++ has equipped me 
-        with object-oriented programming skills.</p>
-        </div>
-        <div class="skill-item">
-          <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/services.png" /></div>
-          <h2>Python</h2>
-          <h4>Beginner Level</h4>
-          <p>Python is a versatile, high-level programming language known for its simplicity and readability, making 
-        it ideal for developers of all experience levels. Python’s strong community support and continual improvements 
-        have solidified its role as one of the most popular programming languages today.</p>
+          <p>Strong foundation in C and C++ including low-level memory management, object-oriented programming, STL, and data structures. Applied in building optimised desktop tools and algorithms.</p>
         </div>
       </div>
     </div>
@@ -89,56 +130,59 @@
   <section id="projects">
     <div class="projects container">
       <div class="projects-header">
-        <h1 class="section-title">Recent <span>Projects</span></h1>
+        <h1 class="section-title">Featured <span>Projects</span></h1>
       </div>
       <div class="all-projects">
-        <div class="project-item">
+
+        <!-- Vyybee — Flagship -->
+        <div class="project-item project-featured">
           <div class="project-info">
             <h1>Project 1</h1>
-            <h2>Gym Membership Management</h2>
-            <h4>(Using HTML, CSS, and JavaScript)</h4>
-            <p>For my Web Development project, I created a dynamic <b>Gym Membership Management System</b> designed to streamline 
-              gym operations. Built using [mention technologies, e.g., HTML, CSS, JavaScript, and a framework like Bootstrap], it 
-              incorporates a real-time updates to ensure efficient management. This project enhanced my skills in web and front-end 
-              development, and responsive design, delivering a solution that optimizes administrative workflows and improves the 
-              overall gym member experience.</p>
-            <a href="https://github.com/vaibhaavvv/Gym-Website-Project.git" target="_blank" type="button" class="cta">GitHub Link</a>
+            <h2>Vyybee — Dating App + Admin Portal</h2>
+            <h4>(Flutter · Node.js · Python · AWS · Next.js · Supabase · Docker · Hugging Face)</h4>
+            <p>
+              A full-stack cross-platform dating application <b>live on Google Play Store with 500+ users</b>, featuring swipe-based matching, real-time chat, and AI-powered content moderation for images, video, voice, and text — built end-to-end with scalable microservices architecture on AWS.<br><br>
+              Also includes a <b>secure admin configuration portal</b> (hosted on AWS S3) with 25+ management modules — MBTI assessment config, user management, elite subscriptions, notification templates, and compatibility matrices. All changes reflect live on the production app. Secured with OTP-based 2FA and JWT role middleware.
+            </p>
+            <a href="https://www.vyybee.in/" target="_blank" type="button" class="cta1">Tap Here</a>
           </div>
           <div class="project-img">
-            <img src="./img/banner-6.jpg" alt="img">
+            <img src="./img/vyybee-bg.jpeg" alt="Vyybee App" onerror="this.style.background='linear-gradient(135deg,#1a0a0a,#2d1515)';this.style.display='block'">
+            <div class="project-overlay-badge">
+              <span class="badge-text">💞 500+ Users</span>
+              <span class="badge-sub">▶ Live on Google Play Store</span>
+            </div>
           </div>
         </div>
+
+        <!-- Gym Membership -->
         <div class="project-item">
           <div class="project-info">
             <h1>Project 2</h1>
-            <h2>Student Report Card Management</h2>
-            <h4>(Using C++)</h4>
-            <p>The C++ Student Report Card Management Project is designed to help manage student report cards efficiently. Using 
-              this project, users can add and view student records, including each student's name, roll number, subject grades, 
-              and overall percentage. Built with object-oriented programming concepts in C++, the project demonstrates essential 
-              skills in data management and file handling. This project is ideal for anyone wanting a hands-on understanding of 
-              basic file operations and class structures in C++.</p>
-            <a href="https://github.com/vaibhaavvv/Student-Report-card-Management-Project.git" type="button" class="cta">GitHub Link</a>
+            <h2>Gym Membership Management System</h2>
+            <h4>(HTML · CSS · Bootstrap · JavaScript · Node.js · Express.js · MongoDB)</h4>
+            <p>A full-stack web application with user registration, email verification, and a fully responsive UI. Developed engaging user flows across three major modules, achieving a 25% increase in session duration and a 15% improvement in user satisfaction scores.</p>
+            <a href="https://gym-management-website-alpha.vercel.app/" target="_blank" type="button" class="cta1">Tap Here</a>
           </div>
           <div class="project-img">
-            <img src="./img/final-report.jpg" alt="img">
+            <img src="./img/banner-6.jpg" alt="Gym Membership">
           </div>
         </div>
+
+        <!-- Zomato Data Analysis -->
         <div class="project-item">
           <div class="project-info">
             <h1>Project 3</h1>
             <h2>Zomato Data Analysis</h2>
-            <h4>(Using Python)</h4>
-            <p>For my Python project, I developed a versatile data analysis project that describe purpose, [e.g., automates data 
-              analysis, manages customer finances, or scrapes web data]. Utilizing Python’s extensive libraries like NumPy, Pandas, 
-              Matplotlib, and others, I focused on building efficient, modular code with clear documentation to ensure usability 
-              and scalability.</p>
-            <a href="https://github.com/vaibhaavvv/DA-Project.git" type="button" class="cta">GitHub Link</a>
+            <h4>(Python · Pandas · NumPy · Seaborn · Matplotlib)</h4>
+            <p>Performed exploratory data analysis and visualisation on the Zomato restaurant dataset to uncover actionable market insights. Improved data handling speed by 30% through efficient use of Pandas and NumPy pipelines. Delivered clear visualisations using Seaborn and Matplotlib.</p>
+            <a href="https://github.com/vaibhaavvv/DA-Project" target="_blank" type="button" class="cta1">Tap Here</a>
           </div>
           <div class="project-img">
-            <img src="./img/Riders.jpg" alt="img">
+            <img src="./img/Riders.jpg" alt="Zomato Analysis">
           </div>
         </div>
+
       </div>
     </div>
   </section>
@@ -147,23 +191,71 @@
   <!-- About Section -->
   <section id="about">
     <div class="about container">
+
+      <!-- Left: Experience Timeline -->
       <div class="col-left">
-        <div class="about-img">
-          <img src="./img/img-2.jpg" alt="img">
+        <h2 class="timeline-heading">Experience</h2>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Dec 2025 – Present</span>
+              <h3 class="timeline-role">Software Engineer</h3>
+              <span class="timeline-company">Verbros Technologies Pvt. Ltd.</span>
+              <p>Architecting serverless AWS infrastructure and AI moderation pipelines for Vyybee — 500+ users on Play Store.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Sep 2025 – Nov 2025</span>
+              <h3 class="timeline-role">Associate Backend Engineer</h3>
+              <span class="timeline-company">Verbros Technologies Pvt. Ltd.</span>
+              <p>Built REST API backend with Node.js and Supabase. Contributed to core matching and real-time messaging logic.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Feb 2025 – Mar 2025</span>
+              <h3 class="timeline-role">Web Development Intern</h3>
+              <span class="timeline-company">Unified Mentor Pvt. Ltd.</span>
+              <p>Developed engaging UI components resulting in a 25% increase in session duration across three major projects.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Sep 2024 – Oct 2024</span>
+              <h3 class="timeline-role">Student Intern — Data Analyst</h3>
+              <span class="timeline-company">IBM India</span>
+              <p>Created Python scripts for data analysis using NumPy, Pandas, Seaborn, and Matplotlib. Delivered actionable business insights and applied design patterns to reduce response time by 30%.</p>
+            </div>
+          </div>
+
         </div>
       </div>
+
+      <!-- Right: Bio + Certs -->
       <div class="col-right">
-        <h1 class="section-title">About <span>me</span></h1>
-        <h2>Web Developer</h2>
-        <p>As A Web Developer, I Am Responsible For Designing And Developing Web Pages. My Primary Focus is To Create Responsive, 
-        User-Friendly Experiences That Meet The Needs Of A Diverse Online Audience.<br></p>
-        <h2>Certificates:</h2>
-        <a href="https://drive.google.com/file/d/1vOWzV2nM0zFebVhgXcKwmt6rVmtLc6EG/view?usp=sharing" target="_blank" class="cta1">Web Development <br>-Great Learning</a>
-        <a href="https://drive.google.com/file/d/1XwvCp0kjjTbFD3muEAHZZAw17fuQciJY/view?usp=sharing" target="_blank" class="cta1">C++ Programming <br>-Great Learning</a>
-        <a href="https://drive.google.com/file/d/1cOlMGaa7ND9PpTH997c5pKUIY9mjnhQn/view?usp=sharing" target="_blank" class="cta1">Machine Learning <br>-IBM</a>
-        <a href="https://drive.google.com/file/d/1Yn7cOeAyQ0SnRbYUJFbmJIIIGJrLWN8O/view?usp=sharing" target="_blank" class="cta1">Artificial Intelligence <br>-IBM</a>
-        <a href="https://drive.google.com/file/d/18s8EZi2bCs3ot0dlTMHhs_YQq7LeAe5K/view?usp=sharing" target="_blank" class="cta1">Data Concepts <br>-IBM</a>
+        <h1 class="section-title">About <span>Me</span></h1>
+        <h2>Software Engineer · Backend & Cloud</h2>
+        <p>
+          I'm a Software Engineer based in Lucknow, India — currently building <b>Vyybee</b>, a production dating application, at Verbros Technologies Pvt. Ltd. I specialise in serverless backend architecture, cloud infrastructure on AWS, and AI/ML integration using Hugging Face models.<br><br>
+          I completed my MCA from Shri Ramswaroop Memorial College of Engineering and Management and have been building production systems ever since — from REST APIs and database design to containerised AI pipelines deployed at scale on AWS Lambda.
+        </p>
+        <h2>Certifications</h2>
+        <a href="https://drive.google.com/file/d/18s8EZi2bCs3ot0dlTMHhs_YQq7LeAe5K/view?usp=sharing" target="_blank" class="cta1">Data Visualisation<br><small>— Tata Group</small></a>
+        <a href="https://drive.google.com/file/d/1cOlMGaa7ND9PpTH997c5pKUIY9mjnhQn/view?usp=sharing" target="_blank" class="cta1">Machine Learning<br><small>— IBM</small></a>
+        <a href="https://drive.google.com/file/d/1Yn7cOeAyQ0SnRbYUJFbmJIIIGJrLWN8O/view?usp=sharing" target="_blank" class="cta1">Artificial Intelligence<br><small>— IBM</small></a>
+        <a href="https://drive.google.com/file/d/1vOWzV2nM0zFebVhgXcKwmt6rVmtLc6EG/view?usp=sharing" target="_blank" class="cta1">Web Development<br><small>— Great Learning</small></a>
+        <a href="https://drive.google.com/file/d/1XwvCp0kjjTbFD3muEAHZZAw17fuQciJY/view?usp=sharing" target="_blank" class="cta1">C++ Programming<br><small>— Great Learning</small></a>
       </div>
+
     </div>
   </section>
   <!-- End About Section -->
@@ -172,7 +264,7 @@
   <section id="contact">
     <div class="contact container">
       <div>
-        <h1 class="section-title">Contact <span>info</span></h1>
+        <h1 class="section-title">Contact <span>Info</span></h1>
       </div>
       <div class="contact-items">
         <div class="contact-item">
@@ -192,7 +284,7 @@
         <div class="contact-item">
           <div class="icon"><img src="https://img.icons8.com/bubbles/100/000000/map-marker.png" /></div>
           <div class="contact-info">
-            <h1>Address</h1>
+            <h1>Location</h1>
             <h2>Lucknow, Uttar Pradesh, India</h2>
           </div>
         </div>
@@ -207,14 +299,14 @@
       <div class="brand">
         <h1><span>V</span>aibhav <span>K</span>amal</h1>
       </div>
-      <h2>Your Complete Web Solution</h2>
+      <h2>Backend · Cloud · AI Systems</h2>
       <div class="social-icon">
-        <div class="social-item">
+        <!-- <div class="social-item">
           <a href="https://www.instagram.com/vaibhaavvv___" target="_blank"><img src="https://img.icons8.com/bubbles/100/000000/instagram-new.png" /></a>
         </div>
         <div class="social-item">
           <a href="https://www.x.com/Vaibhavvv03" target="_blank"><img src="https://img.icons8.com/bubbles/100/000000/x.png" /></a>
-        </div>
+        </div> -->
         <div class="social-item">
           <a href="http://linkedin.com/in/vaibhav-kamal-14b502323" target="_blank"><img src="https://img.icons8.com/bubbles/100/000000/linkedin.png" /></a>
         </div>
@@ -222,10 +314,11 @@
           <a href="https://github.com/vaibhaavvv" target="_blank"><img src="https://img.icons8.com/bubbles/100/000000/github.png" /></a>
         </div>
       </div>
-      <p>Copyright © 2024 Vaibhav. All rights reserved</p>
+      <p>Copyright © 2026 Vaibhav Kamal. All rights reserved.</p>
     </div>
   </section>
   <!-- End Footer -->
+
   <script src="./app.js"></script>
 </body>
 
